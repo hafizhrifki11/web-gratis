@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website Gratis - Nama Kamu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Nama Kamu</h1>
+      <nav>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container">
+      <h2>Selamat datang di website gratis</h2>
+      <p>Contoh situs statis yang mudah disesuaikan. Edit teks, gambar, atau ganti warna.</p>
+      <a class="btn" href="#contact">Hubungi saya</a>
+    </div>
+  </main>
+
+  <section id="about" class="container about">
+    <h3>Tentang</h3>
+    <p>Deskripsi singkat tentang kamu atau proyekmu. Ganti paragraf ini dengan bio atau informasi layanan.</p>
+  </section>
+
+  <section id="contact" class="container contact">
+    <h3>Kontak</h3>
+    <!-- contoh form menggunakan Formspree (gratis plan) -->
+    <form action="https://formspree.io/f/your-form-id" method="POST">
+      <label>
+        Nama
+        <input type="text" name="name" required />
+      </label>
+      <label>
+        Email
+        <input type="email" name="_replyto" required />
+      </label>
+      <label>
+        Pesan
+        <textarea name="message" rows="4" required></textarea>
+      </label>
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+    <p class="small">Atau email: nama@contoh.com</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nama Kamu — dibuat dengan ♥</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
